@@ -1,0 +1,1414 @@
+campaignTrail_temp.election_json = [
+    {
+        "model": "campaign_trail.election",
+        "pk": 15,
+        "fields": {
+            "year": 1988,
+            "summary": "<p>With Ronald Reagan exiting the national stage, America is ready to decide if his brand of politics is here to stay. After suffering a routine shellacking in <b><i>'80</b></i> and <b><i>'84</b></i>, the Democratic Party's future remains uncertain. With a new managerial class rising through its ranks and Mario Cuomo gracefully declining to enter the arena, liberals have settled on Illinois senator <b>Paul Simon</b>.</p><p>The decline of the American middle class and the rise of 'family values' will dominate an election that would otherwise mark the final stand of the New Deal. <span style=\"font-size: 1.2em; color: red; text-shadow: 0px 0px 8px white, 0px 0px 10px lightblue; animation: rainbowShift 3s linear infinite;\"><strong><u>Will He Hold The Line</strong></span></u> ?</p>",
+            "image_url": "https://file.garden/akcbdIW-JC2LjOx6/Rev./image.png",
+            "winning_electoral_vote_number": 270,
+            "advisor_url": "https://file.garden/akcbdIW-JC2LjOx6/Rev./ezgif.com-gif-maker.gif",
+"recommended_reading": "<div style=\"overflow-y:scroll;height:300px;\">\n\n<h4 style=\"margin-top: 0.5em;\">Paul Simon and the 1988 Election</h4>\n\n<a href=\"https://www.washingtonpost.com/archive/politics/1987/05/19/illinois-sen-simon-announces-no-frills-bid-for-presidency/062b7f6b-fe4e-465f-820c-17ed09e98dc3/\" target=\"_blank\">\n    Illinois Sen. Simon Announces No-Frills Bid for Presidency\n</a><br>\n\n<a href=\"https://www.washingtonpost.com/archive/politics/1987/11/23/the-wily-simplicity-of-sen-simon/d7e61e99-022a-4527-ae67-ebd6df79af3f/\" target=\"_blank\">\n    The Wily Simplicity of Sen. Simon\n</a><br>\n\n<a href=\"https://americanarchive.org/catalog/cpb-aacip_37-1615dzfh\" target=\"_blank\">\n    Iowa Brown-Black Coalition Presidential Debate\n</a><br>\n\n<a href=\"https://www.youtube.com/watch?v=ZMAGYT9uUzM\" target=\"_blank\">\n    Paul Simon's 1988 Campaign Commercial - Cartoons\n</a><br>\n\n<a href=\"https://www.latimes.com/archives/la-xpm-1988-04-08-mn-1127-story.html\" target=\"_blank\">\n    Simon Suspends Campaigning, Keeps Delegates\n</a><br>\n\n<a href=\"https://books.google.com/books?vid=ISBN9780826402028\" target=\"_blank\">\n    <em>The Once and Future Democrats: Strategies for Change</em> - Paul Simon\n</a><br>\n\n<a href=\"https://books.google.com/books?vid=ISBN9781566251129\" target=\"_blank\">\n    <em>P.S.: The Autobiography of Paul Simon</em>\n</a><br>\n\n<a href=\"https://booknotes.c-span.org/Watch/8465-1\" target=\"_blank\">\n    <em>Codename: Scarlett</em> - An Interview with Jeanne Simon\n</a><br>\n\n<a href=\"https://www.penguinrandomhouse.ca/books/315552/believer-by-david-axelrod/9780143128359\" target=\"_blank\">\n    <em>Believer: My Forty Years in Politics</em> - David Axelrod\n</a><br><br>\n\n<img src=\"https://file.garden/akcbdIW-JC2LjOx6/reading.png\" style=\"max-width: 270px; max-height: 180px; width: auto; height: auto; object-fit: contain;\" alt=\"Paul Simon\">\n\n<p>Hope you enjoyed playing! &mdash; <strong>burrito2045</strong></p>\n\n</div>",
+            "has_visits": 1,
+            "no_electoral_majority_image": "https://thecampaigntrail.net/static/images/2012-no-majority.jpg",
+            "creator": "burrito2045",
+            "is_historical": true,
+            "display_year": "1988: P.S.",
+            "recommended_reading_enabled": true
+        }
+    }
+];
+
+campaignTrail_temp.temp_election_list = [
+    {
+        "id": 15,
+        "year": 1988,
+        "is_premium": 0,
+        "display_year": "1988: P.S."
+    }
+];
+
+RecReading = true;
+
+campaignTrail_temp.credits = "burrito2045";
+
+campaignTrail_temp.global_parameter_json = [
+    {
+        "model": "campaign_trail.global_parameter",
+        "pk": 1,
+        "fields": {
+            "vote_variable": 1.125,
+            "max_swing": 0.12,
+            "start_point": 0.94,
+            "candidate_issue_weight": 10,
+            "running_mate_issue_weight": 3,
+            "issue_stance_1_max": -0.71,
+            "issue_stance_2_max": -0.3,
+            "issue_stance_3_max": -0.125,
+            "issue_stance_4_max": 0.125,
+            "issue_stance_5_max": 0.3,
+            "issue_stance_6_max": 0.71,
+            "global_variance": 0.01,
+            "state_variance": 0.005,
+            "question_count": 34,
+            "default_map_color_hex": "#C9C9C9",
+            "no_state_map_color_hex": "#999999"
+        }
+    }
+];
+
+campaignTrail_temp.candidate_json = [
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 152,
+        "fields": {
+            "first_name": "George",
+            "last_name": "Bush",
+            "election": 15,
+            "party": "Republican",
+            "state": "Texas",
+            "priority": 1,
+            "description": "<p>George Bush has served as Vice President for eight years, and also as a UN Ambassador, Director of the RNC, and Director of the CIA. He is hoping to succeed the popular Reagan, but fights the impression that he is <em>too</em> dependent on his former boss. He must prove he has the independence, ideological rigor, and strength to serve as President, all while finding some way to reduce the popularity of his opponent. Bush appears to be trailing badly as the campaign begins.</p>",
+            "color_hex": "#FF0000",
+            "secondary_color_hex": "#FFA0A0",
+            "is_active": 0,
+            "image_url": "https://thecampaigntrail.net/static/images/george-bush-1988.jpg",
+            "electoral_victory_message": "<h3>Congratulations! You have won the 1988 election.</h3><p>In spite of a hard-fought challenge from Michael Dukakis, you have held on to succeed Ronald Reagan.</p><p>Whatever you did, it must have worked. Observers were leaving your campaign for dead just a few months ago. On the political front, you can continue the policies of Reagan or turn in a more moderate direction. Internationally, you can hopefully oversee a period of relaxed tension with the Soviet Union.</p>",
+            "electoral_loss_message": "<h3>Sorry. You have lost the 1988 election.</h3><p>Perhaps it was always a long-shot -- the American people just seemed ready to move on from Reagan.</p><p>Time will tell if Dukakis governs as a moderate, a liberal, or a technocrat. A lot can happen in four years, but the early gossip is that Bob Dole has the inside track for the 1992 nomination. Your next steps are unclear.</p>",
+            "no_electoral_majority_message": "<h3>Sorry. You have lost the 1988 election.</h3><p>Although the Electoral College was tied, the Democrats have won a solid majority in the House, and will elevate Michael Dukakis to the Presidency.</p><p>Time will tell if Dukakis governs as a moderate, a liberal, or a technocrat. A lot can happen in four years, but the early gossip is that Bob Dole has the inside track for the 1992 nomination. Your next steps are unclear.</p>",
+            "description_as_running_mate": "'",
+            "candidate_score": 1,
+            "running_mate": false
+        }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 153,
+        "fields": {
+            "first_name": "Paul",
+            "last_name": "Simon",
+            "election": 15,
+            "party": "Democratic",
+            "state": "Illinois",
+            "priority": 2,
+            "description": "<div style=\"overflow-y:scroll;height:200px;\"><p><i>\"But, baby, look at you now.\"</i></p><p>While Paul Simon, then three, was voted 'prettiest boy baby' by the <i>Eugene Register-Guard</i> in 1932, he couldn't have fallen further from the judges' good graces. After unseating a geriatric Charles Percy in 1984, the freshman senator entered the chamber with floppy earlobes, horn-rimmed glasses, a putty-like face, and his trademark bow tie. By 1988, he properly planted himself as somewhat of an ugly duckling within the Democratic Party, which has spent the past eight years searching its soul for a candidate with sufficient good looks and television appeal to stand toe-to-toe with Reagan.</p>\n<p>As an antique Truman Democrat, Simon's articles of faith firmly align well within New Deal orthodoxy, but his support for a balanced-budget amendment sets him apart from the typical tax-and-spender. There remains, to be sure, a certain implausibility about Simon's position as the nominee. His wardrobe oddities attract a limited number of anti-chic contrarians, but they sure make a candidate seem quirky, among others. Whether going up against the prevailing winds, it will be the American people who decide the fate of his stubbornness.</p></div>",
+            "color_hex": "#0000FF",
+            "secondary_color_hex": "#90C0FF",
+            "is_active": 1,
+            "image_url": "https://file.garden/akcbdIW-JC2LjOx6/Rev./sim.gif",
+            "electoral_victory_message": "<h3>Congratulations! You have won the 1988 election.</h3><p>In spite of a hard-fought challenge from George Bush, you have held on to succeed Ronald Reagan.</p><p>You were always the favorite to win, but a lot could have gone wrong. On the political front, you can work a Democratic House to overturn the worst excesses of Reagan. Internationally, you can hopefully oversee a period of relaxed tension with the Soviet Union.</p>",
+            "electoral_loss_message": "<h3>Sorry. You have lost the 1988 election.</h3><p>In spite of you being the favorite, things just never seemed to click once the real campaigning began.</p><p>Time will tell if Bush governs as a moderate, or a staunch conservative. Many Democrats feel that this election was yours to lose, and it seems unlikely that you will be welcome to run again in four years. Your term as Governor, however, runs through 1991.</p>",
+            "no_electoral_majority_message": "<h3>Congratulations! You have won the 1988 election.</h3><p>Although the Electoral College was tied, the Democrats have won a solid majority in the House, and will elevate Michael Dukakis to the Presidency.</p><p>On the political front, you can work a Democratic House to overturn the worst excesses of Reagan. Internationally, you can hopefully oversee a period of relaxed tension with the Soviet Union.</p>",
+            "description_as_running_mate": "'",
+            "candidate_score": 1,
+            "running_mate": false
+        }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 154,
+        "fields": {
+            "first_name": "Ron",
+            "last_name": "Paul",
+            "election": 15,
+            "party": "Libertarian",
+            "state": "Texas",
+            "priority": 3,
+            "description": "'",
+            "color_hex": "#FFFF00",
+            "secondary_color_hex": "#FFFFC0",
+            "is_active": 0,
+            "image_url": "'",
+            "electoral_victory_message": "'",
+            "electoral_loss_message": "'",
+            "no_electoral_majority_message": "'",
+            "description_as_running_mate": "'",
+            "candidate_score": 1,
+            "running_mate": false
+        }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 155,
+        "fields": {
+            "first_name": "Lenora",
+            "last_name": "Fulani/Other",
+            "election": 15,
+            "party": "Independent",
+            "state": "Pennsylvania",
+            "priority": 4,
+            "description": "'",
+            "color_hex": "#00C100",
+            "secondary_color_hex": "#A1FFA1",
+            "is_active": 0,
+            "image_url": "'",
+            "electoral_victory_message": "'",
+            "electoral_loss_message": "'",
+            "no_electoral_majority_message": "'",
+            "description_as_running_mate": "'",
+            "candidate_score": 1,
+            "running_mate": false
+        }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 156,
+        "fields": {
+            "first_name": "Dan",
+            "last_name": "Quayle",
+            "election": 15,
+            "party": "Republican",
+            "state": "Indiana",
+            "priority": 5,
+            "description": "'",
+            "color_hex": "#FF0000",
+            "secondary_color_hex": "#FFA0A0",
+            "is_active": 0,
+            "image_url": "https://thecampaigntrail.net/static/images/dan-quayle-1988.jpg",
+            "electoral_victory_message": "'",
+            "electoral_loss_message": "'",
+            "no_electoral_majority_message": "'",
+            "description_as_running_mate": "<p>Dan Quayle has served as a Senator from Indiana for the past seven years. He would be an unexpected choice, and the first baby boomer to run on a national ticket. He does not have a long record of achievement at the highest stage, but he could have some appeal to social conservatives, Midwesterners, and younger voters. There is some skepticism about his intellect, and his campaigning and debating ability.</p>",
+            "candidate_score": 0,
+            "running_mate": true
+        }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 157,
+        "fields": {
+            "first_name": "Bob",
+            "last_name": "Dole",
+            "election": 15,
+            "party": "Republican",
+            "state": "Kansas",
+            "priority": 6,
+            "description": "'",
+            "color_hex": "#FF0000",
+            "secondary_color_hex": "#FFA0A0",
+            "is_active": 0,
+            "image_url": "https://thecampaigntrail.net/static/images/bob-dole-1988.jpg",
+            "electoral_victory_message": "'",
+            "electoral_loss_message": "'",
+            "no_electoral_majority_message": "'",
+            "description_as_running_mate": "<p>Bob Dole was Bush's primary rival for the Republican nomination. He has served as a Senator from Kansas since 1969. He is the preferred choice of many in the party, and has a loyal following on Capitol Hill. Many believe he would help immensely in the farm states. On the other hand, Dole served as Gerald Ford's running mate in 1976, and made some over-the-top attacks on Jimmy Carter which served as a distraction. He and Bush also have lukewarm feelings for each other.</p>",
+            "candidate_score": 0,
+            "running_mate": true
+        }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 158,
+        "fields": {
+            "first_name": "Jack",
+            "last_name": "Kemp",
+            "election": 15,
+            "party": "Republican",
+            "state": "New York",
+            "priority": 7,
+            "description": "'",
+            "color_hex": "#FF0000",
+            "secondary_color_hex": "#FFA0A0",
+            "is_active": 0,
+            "image_url": "https://thecampaigntrail.net/static/images/jack-kemp-1988.jpg",
+            "electoral_victory_message": "'",
+            "electoral_loss_message": "'",
+            "no_electoral_majority_message": "'",
+            "description_as_running_mate": "<p>Jack Kemp is a Congressman from New York who has served since the early 1970s. Before that, he was a well-known professional football quarterback. He was one of the main architects and proponents of Reagan's supply-side tax cuts, and is known to be a staunch fiscal conservative. This could cut both ways in a general election. He would be a good choice for most Republicans, and is consistently mentioned as a possible running-mate.</p>",
+            "candidate_score": 0,
+            "running_mate": true
+        }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 159,
+        "fields": {
+            "first_name": "Pat",
+            "last_name": "Leahy",
+            "election": 15,
+            "party": "Democratic",
+            "state": "Vermont",
+            "priority": 8,
+            "description": "'",
+            "color_hex": "#0000FF",
+            "secondary_color_hex": "#90C0FF",
+            "is_active": 0,
+            "image_url": "https://file.garden/akcbdIW-JC2LjOx6/Rev./pat.png",
+            "electoral_victory_message": "'",
+            "electoral_loss_message": "'",
+            "no_electoral_majority_message": "'",
+            "description_as_running_mate": "<p>Patrick Leahy is a rather unusual specimen of a New England Democrat. After eight years as a county prosecutor, Leahy made history in 1974 by becoming the first Democrat ever elected to the Senate from the Green Mountain State after resting on the laurels of Watergate. His campaign was rather odd, featuring a half-hour promotional film aired in segments before broadcasts of <i>Jeopardy!</i> Since then, he has remained a popular figure among Vermonters, surviving two re-election campaigns in an otherwise Republican stronghold.</p>\n<p>Leahy gives Simon a reasonably well-established liberal with agriculture and judicial experience. He lacks much name recognition outside New England or any constituency Simon hasn't already tried to court. Still, his winning streak suggests he may know something we don't.</p>",
+            "candidate_score": 0,
+            "running_mate": true
+        }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 160,
+        "fields": {
+            "first_name": "Barbara",
+            "last_name": "Boxer",
+            "election": 15,
+            "party": "Democratic",
+            "state": "California",
+            "priority": 9,
+            "description": "'",
+            "color_hex": "#0000FF",
+            "secondary_color_hex": "#90C0FF",
+            "is_active": 0,
+            "image_url": "https://file.garden/akcbdIW-JC2LjOx6/Rev./box.png",
+            "electoral_victory_message": "'",
+            "electoral_loss_message": "'",
+            "no_electoral_majority_message": "'",
+            "description_as_running_mate": "<p>Boxer first entered politics on the Marin County Board of Supervisors in 1976 before getting elected to Congress in 1982. Her campaign slogan was rather straightforward: 'Barbara Boxer Gives a Damn.' Since then, she's made a name for herself as the House's 'liberal lion,' being a staunch supporter of codifying Roe v. Wade. Boxer has also devoted considerable attention to the AIDS epidemic ravaging her Bay Area constituency.</p>\n<p>She's as progressive as you're going to get in terms of running mates.\n Boxer offers a younger, considerably less droopy face to the ticket, along with a foothold on the West Coast and among women voters. The more pressing caveat is that Reagan Democrats won't jibe with her selection. Simon already has enough trouble convincing culturally conservative voters that he isn't another McGovern, and putting a congresswoman from Marin County on the ticket won't settle their daggers.",
+            "candidate_score": 0,
+            "running_mate": true
+        }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 161,
+        "fields": {
+            "first_name": "Bill",
+            "last_name": "Clinton",
+            "election": 15,
+            "party": "Democratic",
+            "state": "Arkansas",
+            "priority": 10,
+            "description": "'",
+            "color_hex": "#0000FF",
+            "secondary_color_hex": "#90C0FF",
+            "is_active": 0,
+            "image_url": "https://file.garden/akcbdIW-JC2LjOx6/Rev./slick.png",
+            "electoral_victory_message": "'",
+            "electoral_loss_message": "'",
+            "no_electoral_majority_message": "'",
+            "description_as_running_mate": "<p style=\"color: #8b0000; font-size: 13px;\"><strong><em>P.S.</em></strong> <em>You did come here to play as Paul Simon, didn't you? I'd recommend saving this for your second playthrough.</em></p><p>The matter of fact is simple: liberalism is dead. It's simply not a winner among the American people. Or so goes the thinking among a younger generation of Democrats. Among them is Arkansas Governor Bill Clinton, a Rhodes Scholar with a boyish face and a head larger than his mansion in Little Rock. First elected in 1978, Clinton was promptly thrown out two years later, only to rise from the grave in 1982.</p>\n<p>As a running mate, he offers Simon some Southern credentials and a connection to the party's increasingly influential moderate wing. The trouble is that Clinton is the antithesis of what Simon stands for and won't be afraid of taking the bull by the horns if it doesn't go his way. But if it all goes to hell, <span style=\"font-size: 1.2em; color: black\"><strong><u>Don't Stop</u></strong></span>!</p>",
+            "candidate_score": 0,
+            "running_mate": true
+        }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 162,
+        "fields": {
+            "first_name": "Jesse",
+            "last_name": "Jackson",
+            "election": 15,
+            "party": "Democrat",
+            "state": "Illinois",
+            "priority": 11,
+            "description": "'",
+            "color_hex": "#0000FF",
+            "secondary_color_hex": "#90C0FF",
+            "is_active": 0,
+            "image_url": "https://thecampaigntrail.net/static/images/jesse-jackson-1988.jpg",
+            "electoral_victory_message": "'",
+            "electoral_loss_message": "'",
+            "no_electoral_majority_message": "'",
+            "description_as_running_mate": "<p>Jesse Jackson was Dukakis's most successful challenger for the Democratic nomination. He has consistently pushed liberal positions, and would be the first African-American to appear on a major party ticket. In the environment of 1988, his race could be an asset and a liability. Many of supporters feel that his success in the primaries should warrant his selection as the running mate, and passing him up could dampen enthusiasm among black and liberal voters.</p>",
+            "candidate_score": 0,
+            "running_mate": false
+        }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 163,
+        "fields": {
+            "first_name": "Andre",
+            "last_name": "Marrou",
+            "election": 15,
+            "party": "Libertarian",
+            "state": "Alaska",
+            "priority": 12,
+            "description": "'",
+            "color_hex": "#FFFF00",
+            "secondary_color_hex": "#FFFFC0",
+            "is_active": 0,
+            "image_url": "'",
+            "electoral_victory_message": "'",
+            "electoral_loss_message": "'",
+            "no_electoral_majority_message": "'",
+            "description_as_running_mate": "'",
+            "candidate_score": 0,
+            "running_mate": true
+        }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 164,
+        "fields": {
+            "first_name": "Other",
+            "last_name": "Other",
+            "election": 15,
+            "party": "Independent",
+            "state": "Pennsylvania",
+            "priority": 13,
+            "description": "'",
+            "color_hex": "#00C100",
+            "secondary_color_hex": "#A1FFA1",
+            "is_active": 0,
+            "image_url": "'",
+            "electoral_victory_message": "'",
+            "electoral_loss_message": "'",
+            "no_electoral_majority_message": "'",
+            "description_as_running_mate": "'",
+            "candidate_score": 0,
+            "running_mate": true
+        }
+    }
+];
+
+campaignTrail_temp.running_mate_json = [
+    {
+        "model": "campaign_trail.running_mate",
+        "pk": 106,
+        "fields": {
+            "candidate": 155,
+            "running_mate": 164
+        }
+    },
+    {
+        "model": "campaign_trail.running_mate",
+        "pk": 105,
+        "fields": {
+            "candidate": 154,
+            "running_mate": 163
+        }
+    },
+    {
+        "model": "campaign_trail.running_mate",
+        "pk": 101,
+        "fields": {
+            "candidate": 153,
+            "running_mate": 159
+        }
+    },
+    {
+        "model": "campaign_trail.running_mate",
+        "pk": 98,
+        "fields": {
+            "candidate": 152,
+            "running_mate": 156
+        }
+    },
+    {
+        "model": "campaign_trail.running_mate",
+        "pk": 99,
+        "fields": {
+            "candidate": 152,
+            "running_mate": 157
+        }
+    },
+    {
+        "model": "campaign_trail.running_mate",
+        "pk": 102,
+        "fields": {
+            "candidate": 153,
+            "running_mate": 160
+        }
+    },
+    {
+        "model": "campaign_trail.running_mate",
+        "pk": 103,
+        "fields": {
+            "candidate": 153,
+            "running_mate": 161
+        }
+    },
+    {
+        "model": "campaign_trail.running_mate",
+        "pk": 100,
+        "fields": {
+            "candidate": 152,
+            "running_mate": 158
+        }
+    }
+];
+
+campaignTrail_temp.opponents_default_json = [
+    {
+        "election": 15,
+        "candidates": [
+            152,
+            153,
+            154,
+            155,
+            162
+        ]
+    }
+];
+
+campaignTrail_temp.opponents_weighted_json = [
+    {
+        "election": 15,
+        "candidates": [
+            152,
+            153,
+            154,
+            155,
+            162
+        ]
+    }
+];
+
+campaignTrail_temp.modBoxTheme = {
+    "header_color": "#0f172a",
+    "header_text_color": "#ffffff",
+    "description_background_color": "#ffffff",
+    "description_text_color": "#111827",
+    "main_color": "#bfe6ff",
+    "secondary_color": "#2563eb",
+    "ui_text_color": "#ffffff"
+};
+
+jet_data = {
+    "headerColor": "#1c1c22",
+    "headerTextColor": "#ffffff",
+    "windowColor": "#fcfcfc",
+    "containerColor": "#1947A3",
+    "innerWindowColor": "#fcfcfc",
+    "innerWindowTextColor": "#000000",
+    "descriptionWindowColor": "#f8f8f8",
+    "descriptionWindowTextColor": "#000000",
+    "startButtonColor": "#1c1c22",
+    "bannerImageUrl": "https://file.garden/akcbdIW-JC2LjOx6/Rev./banner.png",
+    "backgroundImageUrl": "https://i.redd.it/ffah5jifzt811.jpg",
+    "gameTitle": "Rev.",
+    "customQuote": "",
+    "quoteTextColor": "#ffffff",
+    "endingTextColor": "#000000",
+    "modBoxTheme": {
+        "header_color": "#0f172a",
+        "header_text_color": "#ffffff",
+        "header_image_url": "",
+        "header_text_shadow": "",
+        "header_font": "",
+        "header_margin": "",
+        "description_background_color": "#ffffff",
+        "description_text_color": "#111827",
+        "main_color": "#bfe6ff",
+        "secondary_color": "#2563eb",
+        "secondary_hover_color": "",
+        "scrollbar_color": "",
+        "scrollbar_width": "",
+        "image_border": "",
+        "election_image_display": "",
+        "ui_text_color": "#ffffff"
+    }
+};
+
+//#startcode
+
+function applyTheme(theme) {
+    const gameHeader = document.querySelector(".game_header");
+    if (gameHeader && theme.coloring_title) {
+        gameHeader.style.backgroundColor = theme.coloring_title;
+    }
+
+    const gameWindow = document.getElementById("game_window");
+    if (gameWindow && theme.coloring_window) {
+        gameWindow.style.backgroundColor = theme.coloring_window;
+    }
+
+    const container = document.querySelector(".container");
+    if (container && theme.coloring_container) {
+        container.style.backgroundColor = theme.coloring_container;
+    }
+
+    const headerImg = document.getElementById("header");
+    if (headerImg && theme.header_image) {
+        headerImg.src = theme.header_image;
+    }
+
+    if (theme.body_background) {
+        document.body.style.backgroundImage = `url("${theme.body_background}")`;
+        document.body.style.backgroundSize = "cover";
+        document.body.style.backgroundAttachment = "fixed";
+    }
+
+    const style = document.createElement("style");
+    style.textContent = `
+.overlay_window h3 {
+    background-color: #1c1c22;
+    color: white;
+}
+.inner_window_question h3 {
+    background-color: #1c1c22;
+    color: white;
+}
+@keyframes rainbowShift {
+    0%   { filter: hue-rotate(0deg); }
+    100% { filter: hue-rotate(360deg); }
+}
+      #results_container { color: #000000; }
+      #wittyquote { color: #ffffff; }
+      .game_header h2 { color: #ffffff; }
+      .inner_window_w_desc { background-color: #fcfcfc !important; color: #000000; }
+      .inner_window_front, .person_description_window, .election_description_window, .description_window_small { background-color: #f8f8f8 !important; color: #000000; }
+      .campaign_trail_start_emphasis { background-color: #1c1c22 !important; }
+  .container, #game_window {
+    border: 2px solid #8A8A8A !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+  }
+.overlay_window {
+height: 70%;
+}
+  #player {
+    border: 2px solid #000000 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+  }
+
+  .game_header {
+    border-radius: 0 !important;
+    box-shadow: none !important;
+  }
+
+  .inner_window_front, .inner_window_w_desc,
+  .person_description_window, .election_description_window,
+  .description_window_small, .overlay_window {
+    border: 1px solid #000000 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+  }
+  .inner_window_question {
+    min-height: 320px;
+    height: auto !important;
+    display: flex;
+    flex-direction: column;
+  }
+#game_window {
+   min-height: 630px;
+}
+  .inner_window_question p:last-of-type {
+    margin: auto auto .5em auto;
+  }
+ #header, #cover {
+    border: none !important;
+  }
+    * {font-family: "MS Sans Serif", Tahoma, "Segoe UI", sans-serif !important;}
+
+    `;
+    document.head.appendChild(style);
+}
+
+corrr = "\n              <h2>P.S.</h2>\n            ";
+
+const theme = nct_stuff.themes[nct_stuff.selectedTheme];
+
+// define / override theme values
+theme.coloring_title     = "#1c1c22";
+theme.coloring_window    = "#fcfcfc";
+theme.coloring_container = "#1947A3";
+theme.header_image = "https://file.garden/akcbdIW-JC2LjOx6/Rev./banner.png";
+theme.body_background = "https://i.redd.it/ffah5jifzt811.jpg";
+
+applyTheme(theme);
+
+// This is a modified version of the music player
+// used in the mod Duke.
+class Song {
+  constructor(title, artist, album, coverLink, audioOrYouTube) {
+    if (arguments.length <= 4) {
+      audioOrYouTube = coverLink;
+      coverLink = album;
+      album = undefined;
+    }
+
+    this.title = title;
+    this.artist = artist;
+    this.album = album;
+    this.coverLink = coverLink;
+
+    // detect and parse YouTube IDs, otherwise treat as a standard audio link
+    this.youtubeId = extractYouTubeId(audioOrYouTube);
+    this.audioLink = this.youtubeId ? null : (audioOrYouTube || null);
+  }
+  getTitle() { return this.title; }
+  getArtist() { return this.artist; }
+  getAlbum() { return this.album; }
+  getCoverLink() { return this.coverLink; }
+  getAudioLink() { return this.audioLink; }
+  getYouTubeId() { return this.youtubeId; }
+}
+
+class Playlist {
+  constructor() {
+    this.songs = [];
+    this.currentSongIndex = 0;
+  }
+  addSong(song) { this.songs.push(song); }
+  getCurrentSong() { return this.songs[this.currentSongIndex]; }
+
+  playNext() {
+    if (this.songs.length === 0) return;
+    this.currentSongIndex = (this.currentSongIndex + 1) % this.songs.length;
+  }
+
+  playPrevious() {
+    if (this.songs.length === 0) return;
+    this.currentSongIndex = (this.currentSongIndex - 1 + this.songs.length) % this.songs.length;
+  }
+}
+
+window.Playlist = Playlist;
+window.Song = Song;
+
+let activePlaylist = new Playlist();
+let audioInstance = null;
+let currentVolume = 5;
+
+const ASSETS = {
+  bg: "https://upload.wikimedia.org/wikipedia/commons/d/d2/Solid_white.png",
+  infoBg: "https://raw.githubusercontent.com/FlongydOlson/OlsonMods/refs/heads/main/Y./transparent.png",
+  btnPrev: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='black'%3E%3Cpolygon points='13,4.5 4.5,12 13,19.5' stroke='black' stroke-width='2' stroke-linejoin='round'/%3E%3Crect x='16.5' y='4' width='3' height='16' rx='1.5'/%3E%3C/svg%3E",
+  btnPlay: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='black'%3E%3Cpolygon points='6,4.5 18,12 6,19.5' stroke='black' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E",
+  btnPause: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='black'%3E%3Crect x='6' y='4' width='3.5' height='16' rx='1.5'/%3E%3Crect x='14.5' y='4' width='3.5' height='16' rx='1.5'/%3E%3C/svg%3E",
+  btnNext: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='black'%3E%3Crect x='4.5' y='4' width='3' height='16' rx='1.5'/%3E%3Cpolygon points='11,4.5 19.5,12 11,19.5' stroke='black' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E",
+  volIcon: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='miter'%3E%3Cpath d='M2 8h4l5-5v18l-5-5H2z' fill='white'/%3E%3Cline x1='6' y1='8' x2='6' y2='16'/%3E%3Cpath d='M14 7c2.5 2.5 2.5 7.5 0 10'/%3E%3Cpath d='M18 5c3.5 3.5 3.5 10.5 0 14'/%3E%3C/svg%3E"
+};
+
+// YouTube URL support
+let ytApiReady = false;
+let ytPlayer = null;
+let ytPlayerReady = false;
+let ytConstructing = false;
+let ytReadyPending = false;
+let ytProgressTimer = null;
+let backendVolume = 1;
+
+const ytHooks = {
+  onEnded: null,
+  onProgress: null
+};
+
+const ytCallbacks = [];
+
+function flushYTCallbacks() {
+  while (ytCallbacks.length) {
+    const cb = ytCallbacks.shift();
+    try {
+      cb?.();
+    } catch (e) {
+      console.log("YouTube player callback failed.", e);
+    }
+  }
+}
+
+function extractYouTubeId(url) {
+  if (typeof url !== "string") return null;
+  const match = url.match(/(?:youtu\.be\/|youtube\.com\/(?:watch\?v=|embed\/|v\/|shorts\/))([\w-]{11})/);
+  return match ? match[1] : null;
+}
+
+function isYouTubeSong(song) {
+  return !!song?.getYouTubeId?.();
+}
+
+(function injectYouTubeAPI() {
+  if (document.getElementById("yt-iframe-api")) return;
+  const tag = document.createElement("script");
+  tag.id = "yt-iframe-api";
+  tag.src = "https://www.youtube.com/iframe_api";
+  document.head.appendChild(tag);
+})();
+
+window.onYouTubeIframeAPIReady = function () {
+  ytApiReady = true;
+};
+
+function applyVolumeToYT() {
+  if (!ytPlayer) return;
+  try {
+    ytPlayer.setVolume(Math.round(backendVolume * 100));
+    if (backendVolume === 0) ytPlayer.mute();
+    else ytPlayer.unMute();
+  } catch (e) {}
+}
+
+function ensureYTPlayer(onReady) {
+  if (onReady) ytCallbacks.push(onReady);
+  if (ytPlayer && ytPlayerReady) {
+    flushYTCallbacks();
+    return;
+  }
+  if (ytConstructing) return;
+
+  const createPlayer = () => {
+    const holder = document.getElementById("ytplayer") || (() => {
+      const el = document.createElement("div");
+      el.id = "ytplayer";
+      el.style.width = "0px";
+      el.style.height = "0px";
+      el.style.position = "absolute";
+      el.style.overflow = "hidden";
+      el.style.pointerEvents = "none";
+      document.body.appendChild(el);
+      return el;
+    })();
+
+    ytConstructing = true;
+    try {
+      ytPlayer = new YT.Player(holder, {
+        height: "0",
+        width: "0",
+        videoId: "",
+        playerVars: {
+          autoplay: 0,
+          controls: 0,
+          disablekb: 1,
+          fs: 0,
+          rel: 0,
+          playsinline: 1
+        },
+        events: {
+          onReady: () => {
+            if (ytConstructing) {
+              ytReadyPending = true;
+              return;
+            }
+            ytPlayerReady = true;
+            applyVolumeToYT();
+            flushYTCallbacks();
+          },
+          onStateChange: (e) => {
+            if (e.data === YT.PlayerState.ENDED) {
+              ytHooks.onEnded?.();
+            }
+            if (e.data === YT.PlayerState.PLAYING) {
+              applyVolumeToYT();
+            }
+          }
+        }
+      });
+    } catch (e) {
+      ytConstructing = false;
+      console.log("Could not create the YouTube player.", e);
+      return;
+    }
+    ytConstructing = false;
+
+    if (ytReadyPending) {
+      ytReadyPending = false;
+      ytPlayerReady = true;
+      applyVolumeToYT();
+      flushYTCallbacks();
+    }
+  };
+
+  if (ytApiReady && window.YT && window.YT.Player) {
+    createPlayer();
+  } else {
+    const timer = setInterval(() => {
+      if (ytApiReady && window.YT && window.YT.Player) {
+        clearInterval(timer);
+        createPlayer();
+      }
+    }, 50);
+  }
+}
+
+function stopYTProgressPump() {
+  if (ytProgressTimer) {
+    clearInterval(ytProgressTimer);
+    ytProgressTimer = null;
+  }
+}
+
+function startYTProgressPump() {
+  stopYTProgressPump();
+  ytProgressTimer = setInterval(() => {
+    ytHooks.onProgress?.(backendGetCurrentTime(), backendGetDuration());
+  }, 250);
+}
+
+function backendSetSrcAndLoad(song, audio) {
+  if (!song) return;
+
+  if (isYouTubeSong(song)) {
+    stopYTProgressPump();
+    ensureYTPlayer(() => {
+      ytPlayer.loadVideoById(song.getYouTubeId());
+      applyVolumeToYT();
+    });
+    audio.pause();
+    audio.removeAttribute("src");
+    audio.load();
+  } else {
+    stopYTProgressPump();
+    if (ytPlayer) {
+      try { ytPlayer.stopVideo(); } catch (e) {}
+    }
+    audio.src = song.getAudioLink() || "";
+    audio.load();
+  }
+}
+
+function ytCurrentSong() { return activePlaylist.getCurrentSong(); }
+function ytAudioElement() { return getAudioElement(); }
+
+function backendPlay(audio) {
+  const song = ytCurrentSong();
+  if (!song) return Promise.resolve();
+
+  if (isYouTubeSong(song)) {
+    return new Promise((resolve) => {
+      ensureYTPlayer(() => {
+        ytPlayer.playVideo();
+        resolve();
+      });
+    });
+  }
+
+  return audio.play().catch(e => {
+    console.log("Playback deferred for user interaction.", e);
+  });
+}
+
+function backendPause(audio) {
+  const song = ytCurrentSong();
+  if (!song) return;
+
+  if (isYouTubeSong(song)) {
+    ytPlayer?.pauseVideo?.();
+  } else {
+    audio.pause();
+  }
+}
+
+function backendSetVolume(audio, volume) {
+  backendVolume = volume;
+  audio.volume = volume;
+  if (isYouTubeSong(ytCurrentSong())) applyVolumeToYT();
+}
+
+function backendGetCurrentTime() {
+  const song = ytCurrentSong();
+  if (isYouTubeSong(song) && ytPlayer) return ytPlayer.getCurrentTime?.() || 0;
+  const audio = ytAudioElement();
+  return audio ? audio.currentTime || 0 : 0;
+}
+
+function backendGetDuration() {
+  const song = ytCurrentSong();
+  if (isYouTubeSong(song) && ytPlayer) return ytPlayer.getDuration?.() || 0;
+  const audio = ytAudioElement();
+  return audio ? audio.duration || 0 : 0;
+}
+
+function backendSeekTo(seconds) {
+  const song = ytCurrentSong();
+  if (isYouTubeSong(song) && ytPlayer) {
+    ytPlayer.seekTo(seconds, true);
+  } else {
+    const audio = ytAudioElement();
+    if (audio && Number.isFinite(audio.duration)) audio.currentTime = seconds;
+  }
+}
+
+function changePlaylist(newPlaylist) {
+  activePlaylist = newPlaylist;
+  activePlaylist.currentSongIndex = 0;
+
+  updateUI(activePlaylist);
+
+  const audio = getAudioElement();
+  const song = activePlaylist.getCurrentSong();
+
+  if (song) {
+    backendSetSrcAndLoad(song, audio);
+    startYTProgressPump();
+    backendPlay(audio)
+      .then(() => updatePlayPauseIcon(true))
+      .catch(e => console.log("Autoplay action deferred or blocked until user interaction", e));
+  }
+}
+window.changePlaylist = changePlaylist;
+
+function updateUI(playlist) {
+  const currentSong = playlist.getCurrentSong();
+  const player = document.getElementById("player");
+
+  if (!player || !currentSong) return;
+
+  const cover = player.querySelector("#cover");
+  const title = player.querySelector("#title");
+  const artist = player.querySelector("#artist");
+
+  if (cover) cover.src = currentSong.getCoverLink();
+  if (title) title.textContent = currentSong.getTitle();
+  if (artist) {
+    artist.textContent = currentSong.getArtist() + " | " + currentSong.getAlbum();
+  }
+}
+window.updateUI = updateUI;
+
+function getAudioElement() {
+  if (!audioInstance) {
+    audioInstance = document.createElement("audio");
+    audioInstance.id = "audio";
+    document.body.appendChild(audioInstance);
+  }
+  return audioInstance;
+}
+
+function updatePlayPauseIcon(isPlaying) {
+  const btn = document.getElementById("playPauseButton");
+  if (btn) {
+    btn.src = isPlaying ? ASSETS.btnPause : ASSETS.btnPlay;
+  }
+}
+
+function setupMusicPlayer() {
+  const gameWindow = document.getElementById("game_window");
+  if (!gameWindow) {
+    console.warn("game_window element not found. Player will not be attached.");
+    return;
+  }
+
+  if (document.getElementById("player")) return;
+
+  if (activePlaylist.songs.length === 0) {
+    const defaultSongs = [
+      new Song("Once in a Lifetime", "Talking Heads", "Remain in Light (1980)", "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmW_AtK9qE25tqdsQkCbur3yt-IWGInstQburl6MGZFg&s", "https://file.garden/akcbdIW-JC2LjOx6/Rev./Talking%20Heads%20-%20Once%20in%20a%20Lifetime%20(Official%20Video)%20-%20Talking%20Heads%20(128k).mp3"),
+      new Song("Who Do You Want to Be", "Oingo Boingo", "Good for Your Soul (1983)", "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS50G-kTzxCFJebrqhPRY1OEh2--xJo0G-6s1qEzBaXKA&s=10", "https://file.garden/akcbdIW-JC2LjOx6/Rev./Who%20Do%20You%20Want%20To%20Be%20-%20Oingo%20Boingo%20-%20Topic%20(128k).mp3"),
+      new Song("Chemical Wire", "fIREHOSE", "Ragin', Full-On (1986)", "https://upload.wikimedia.org/wikipedia/en/3/3d/Ragin%27%2Cfullon.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original", "https://file.garden/akcbdIW-JC2LjOx6/Rev./Chemical%20Wire.mp3"),
+      new Song("Bigmouth Strikes Again", "The Smiths", "The Queen Is Dead (1986)", "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_rScpwAXApDna1m19vdLO8rnI2yqX7O_lexk3-3pTvg&s=10", "https://file.garden/akcbdIW-JC2LjOx6/Rev./The%20Smiths%20-%20Bigmouth%20Strikes%20Again%20(Official%20Audio)%20-%20The%20Smiths%20(128k).mp3"),
+      new Song("Blister In The Sun", "Violent Femmes ", "Violent Femmes (1983)", "https://thumb.wikimedia.org/wikipedia/en/thumb/b/bc/Violent_Femmes.jpg/250px-Violent_Femmes.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail", "https://file.garden/akcbdIW-JC2LjOx6/Rev./Violent%20Femmes%20-%20Blister%20In%20The%20Sun%20(Lyric%20Video)%20-%20Violent%20Femmes%20(128k).mp3")
+    ];
+    defaultSongs.forEach(song => activePlaylist.addSong(song));
+  }
+
+  const style = document.createElement("style");
+  style.textContent = `
+    #player {
+      border: 3px solid #000000;
+      display: flex;
+      flex-direction: row;
+      height: 60px;
+      background-image: url("${ASSETS.bg}");
+    }
+    #display-box {
+      display: flex;
+      align-items: center;
+      width: 50%;
+    }
+    #cover {
+      width: 60px;
+      height: 60px;
+    }
+    #info-container {
+      display: flex;
+      flex-direction: row;
+      height: auto;
+      width: 380px;
+      background-image: url("${ASSETS.infoBg}");
+      background-size: cover;
+      color: #000000;
+    }
+    #song-info {
+      width: 100%;
+      padding: 5px;
+    }
+    #song-info h3 {
+      font-family: Geneva, Verdana, sans-serif;
+      font-weight: bold;
+      margin: 0;
+    }
+    #song-info p {
+      font-family: Geneva, Verdana, sans-serif;
+      font-size: 12px;
+      margin: 1em 0 0;
+    }
+    #controls-container {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      margin: 5px;
+      width: 100%;
+    }
+    #controls {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      justify-content: flex-start;
+      gap: 8px;
+    }
+    #controls img {
+      width: 28px;
+      height: 28px;
+      cursor: pointer;
+      object-fit: contain;
+      user-select: none;
+    }
+    #progress-bar-container {
+      width: 200%;
+    }
+    #progress-bar {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 80%;
+      height: 12px;
+      background: transparent;
+      cursor: pointer;
+      margin: 20px;
+    }
+    #progress-bar::-webkit-slider-runnable-track {
+      height: 4px;
+      background: #000;
+      border-radius: 999px;
+    }
+    #progress-bar::-moz-range-track {
+      height: 4px;
+      background: #000;
+      border-radius: 999px;
+    }
+    #progress-bar::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 12px;
+      height: 12px;
+      background: #fff;
+      border: 2px solid #000;
+      border-radius: 50%;
+      margin-top: -4px;
+    }
+    #progress-bar::-moz-range-thumb {
+      width: 12px;
+      height: 12px;
+      background: #fff;
+      border: 2px solid #000;
+      border-radius: 1%;
+    }
+    #volume-container {
+      display: flex;
+      flex-direction: row;
+      align-items: flex-start;
+      margin: 5px;
+      margin-top: 10px;
+      width: 50%;
+    }
+    #volume-slider {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 150px;
+      height: 5px;
+      margin-top: 18px;
+      background-color: #E3E3E3;
+      border: 0px solid buttonborder;
+      border-radius: 3px;
+      display: flex;
+      padding: 0;
+      box-sizing: border-box;
+      cursor: pointer;
+    }
+    #volume-slider::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 13px;
+      height: 13px;
+      background: buttonface;
+      background-color: #ffffff;
+      border: 2px solid #000000;
+      border-radius: 25%;
+      cursor: pointer;
+      box-sizing: border-box;
+      margin-top: -2px;
+    }
+    #volume-slider::-moz-range-thumb {
+      width: 13px;
+      height: 13px;
+      background: buttonface;
+      background-color: #ffffff;
+      border: 2px solid #000000;
+      border-radius: 25%;
+      cursor: pointer;
+      box-sizing: border-box;
+    }
+    #menu_container {
+      background-color: transparent;
+    }
+    .footer {
+      border-color: #ffffff;
+    }
+  `;
+  document.head.appendChild(style);
+
+  const playerContainer = document.createElement("div");
+  playerContainer.id = "player";
+  playerContainer.innerHTML = `
+    <div id="display-box">
+      <img id="cover" src="">
+      <div id="info-container">
+        <div id="song-info">
+          <h3 id="title"></h3>
+          <p id="artist"></p>
+        </div>
+      </div>
+    </div>
+    <div id="controls-container">
+      <div id="controls">
+        <img id="prevButton" src="${ASSETS.btnPrev}" alt="Previous">
+        <img id="playPauseButton" src="${ASSETS.btnPause}" alt="Play/Pause">
+        <img id="nextButton" src="${ASSETS.btnNext}" alt="Next">
+      </div>
+      <div id="progress-bar-container">
+        <input type="range" id="progress-bar" value="0" max="100" step="0.1">
+      </div>
+    </div>
+    <div id="volume-container">
+      <img src="${ASSETS.volIcon}" alt="Volume" style="width: 10%; margin-top: 12px;">
+      <div class="is-horizontal" style="margin-left: 1%; height: 126px;">
+        <input id="volume-slider" type="range" min="0" max="9" step="1" value="5">
+      </div>
+      <span id="volume-display" style="font-weight: bold; display: none;">1</span>
+    </div>
+  `;
+
+  gameWindow.insertAdjacentElement("afterend", playerContainer);
+
+  const audio = getAudioElement();
+  const startSong = activePlaylist.getCurrentSong();
+  if (startSong) backendSetSrcAndLoad(startSong, audio);
+  startYTProgressPump();
+  backendSetVolume(audio, currentVolume / 9);
+
+  const playPauseBtn = document.getElementById("playPauseButton");
+  const prevBtn = document.getElementById("prevButton");
+  const nextBtn = document.getElementById("nextButton");
+  const progressBar = document.getElementById("progress-bar");
+  const volumeSlider = document.getElementById("volume-slider");
+  const volDisplay = document.getElementById("volume-display");
+
+  playPauseBtn.addEventListener("click", () => {
+    if (isYouTubeSong(activePlaylist.getCurrentSong())) {
+      const isPlaying = window.YT?.PlayerState
+        ? ytPlayer?.getPlayerState?.() === YT.PlayerState.PLAYING
+        : false;
+      if (isPlaying) {
+        backendPause(audio);
+        updatePlayPauseIcon(false);
+      } else {
+        startYTProgressPump();
+        backendPlay(audio);
+        updatePlayPauseIcon(true);
+      }
+      return;
+    }
+
+    if (audio.paused) {
+      backendPlay(audio)
+        .then(() => updatePlayPauseIcon(true))
+        .catch(err => console.log("Playback interaction error", err));
+    } else {
+      backendPause(audio);
+      updatePlayPauseIcon(false);
+    }
+  });
+
+  const playActiveTrack = () => {
+    updateUI(activePlaylist);
+    const song = activePlaylist.getCurrentSong();
+    if (song) {
+      backendSetSrcAndLoad(song, audio);
+      startYTProgressPump();
+      backendPlay(audio)
+        .then(() => updatePlayPauseIcon(true))
+        .catch(err => console.log("Playback action deferred", err));
+    }
+  };
+
+  const advanceToNextSong = () => {
+    activePlaylist.playNext();
+    playActiveTrack();
+  };
+
+  ytHooks.onEnded = advanceToNextSong;
+
+  ytHooks.onProgress = (current, duration) => {
+    if (duration > 0) progressBar.value = (current / duration) * 100;
+  };
+
+  nextBtn.addEventListener("click", () => {
+    activePlaylist.playNext();
+    playActiveTrack();
+  });
+
+  prevBtn.addEventListener("click", () => {
+    activePlaylist.playPrevious();
+    playActiveTrack();
+  });
+
+  audio.addEventListener("timeupdate", () => {
+    const duration = backendGetDuration();
+    if (Number.isFinite(duration)) {
+      progressBar.value = (backendGetCurrentTime() / duration) * 100;
+    }
+  });
+
+  audio.addEventListener("ended", advanceToNextSong);
+
+  progressBar.addEventListener("input", () => {
+    const duration = backendGetDuration();
+    if (Number.isFinite(duration)) {
+      backendSeekTo((progressBar.value / 100) * duration);
+    }
+  });
+
+  volumeSlider.addEventListener("input", (e) => {
+    currentVolume = parseInt(e.target.value, 10);
+    volDisplay.textContent = currentVolume;
+    backendSetVolume(audio, currentVolume / 9);
+  });
+
+  updateUI(activePlaylist);
+  backendPlay(audio)
+    .then(() => updatePlayPauseIcon(true))
+    .catch(() => updatePlayPauseIcon(false));
+}
+
+setupMusicPlayer();
+
+    document.head.innerHTML += `<link
+      rel="stylesheet"
+      href="https://jetsimon.com/public/crt.css"
+    >`
+    
+    document.body.classList.add("crt");
+
+// <img src="https://file.garden/akcbdIW-JC2LjOx6/Rev./introo.png" width="800">
+document.getElementById("inner_window_1").children[0].innerHTML = `<img src="https://file.garden/akcbdIW-JC2LjOx6/Rev./introo.png" width="500">`;
+document.getElementById("inner_window_1").children[1].innerHTML = `<p><span style=\"font-size: 1.2em; color: red; text-shadow: 0px 0px 8px white, 0px 0px 10px lightblue; animation: rainbowShift 3s linear infinite;\"><i>"The thing that hath been, it is that which shall be; and that which is done is that which shall be done."</i><br>— Ecclesiastes 1:9</span></p> <p>What is the promise of American life? Since the day it was founded, the American nation has been underpinned by a near-religious belief in its own future. It was to be the Land of Democracy and the Land of Promise, where each generation would have more freedom and opportunity than the one before it. To question that promise was to question America. The idea that prosperity would simply go on and on without any sacrifice or responsibility has become a belief held by many Americans.</p> <p>But the better future must be charted out. To remain true to the American tradition may well require us to give up the very habits that have come to constitute it. The question is whether the people are prepared to do the work necessary to achieve it.</p> <p><b><i>What, then, must be done?</i></b></p>`;
+document.getElementById("game_start").innerHTML = "<strong>Lord knows.</strong>";
+// document.styleSheets[1].insertRule("#inner_window_1 > *:nth-child(2) { margin-left: -20px; }", 0);
+const target = document.getElementById("inner_window_1").children[1];
+
+target.style.fontSize = "14px";
+target.style.width = "100%";
+target.style.marginLeft = "0";
+target.style.boxSizing = "border-box";
+target.style.transform = "translateX(-20px)";
+
+HistHexcolour=["#FF0000","#0000FF","#00C100","#FFFF00"]; HistName=["George Bush"," Paul Simon"," Lenora Fulani/Other","Ron Paul"]; HistEV=[320,218,0,0]; HistPV=["46,929,831","44,275,569","431,241","422,079"]; HistPVP=["51.0%","48.1%","0.5%","0.5%"];
+
+campaignTrail_temp.achievements = {
+    "Pee-Wee’s Big Adventure": {
+        "image": "https://file.garden/akcbdIW-JC2LjOx6/Achievements/peewee.png",
+        "description": "Win the presidency.",
+        "cannotBeCheated": true
+    },
+    "The Bow Tie That Binds": {
+        "image": "https://file.garden/akcbdIW-JC2LjOx6/Achievements/bow.png",
+        "description": "Refuse a makeover.",
+        "cannotBeCheated": true
+    },
+    "Bush Defeats Simon": {
+        "image": "https://file.garden/akcbdIW-JC2LjOx6/Achievements/dew.png",
+        "description": "Win exactly 270 EVs.",
+        "cannotBeCheated": true
+    },
+    "A Righteous Government": {
+        "image": "https://file.garden/akcbdIW-JC2LjOx6/Achievements/arist.png",
+        "description": "Win 350+ EVs.",
+        "cannotBeCheated": true
+    },
+    "The Pharaoh of Little Egypt": {
+        "image": "https://file.garden/akcbdIW-JC2LjOx6/Achievements/pharaoh.png",
+        "description": "Top 60% in Illinois.",
+        "cannotBeCheated": true
+    },
+    "Morning in America, Again": {
+        "image": "https://file.garden/akcbdIW-JC2LjOx6/Achievements/bush.png",
+        "description": "Lose with under 100 EVs.",
+        "cannotBeCheated": true
+    },
+    "The Road to Damascus": {
+        "image": "https://file.garden/akcbdIW-JC2LjOx6/Achievements/damascus.png",
+        "description": "Win Carter ’80 plus CA and TX.",
+        "cannotBeCheated": true
+    },
+    "You Can Call Me Al": {
+        "image": "https://file.garden/akcbdIW-JC2LjOx6/Achievements/alg.png",
+        "description": "Beat Gore and win TN.",
+        "cannotBeCheated": true
+    },
+    "Where’s Joe?": {
+        "image": "https://file.garden/akcbdIW-JC2LjOx6/Achievements/joe.png",
+        "description": "Lose the industrial Midwest.",
+        "cannotBeCheated": true
+    },
+    "A Pair of Spectacles": {
+        "image": "https://file.garden/akcbdIW-JC2LjOx6/Achievements/leaach.png",
+        "description": "Win with Leahy.",
+        "cannotBeCheated": true
+    },
+    "Happy Days Are Here Again": {
+        "image": "https://file.garden/akcbdIW-JC2LjOx6/Achievements/fdr.png",
+        "description": "Get The Once and Future King.",
+        "cannotBeCheated": true
+    },
+    "Gerry’s Revenge": {
+        "image": "https://file.garden/akcbdIW-JC2LjOx6/Achievements/yura.png",
+        "description": "Flip Mondale’s narrow losses.",
+        "cannotBeCheated": true
+    },
+    "Go West, Young Man": {
+        "image": "https://file.garden/akcbdIW-JC2LjOx6/Achievements/go%20west.png",
+        "description": "Win without the Old South.",
+        "cannotBeCheated": true
+    },
+    "Sisters Are Doin’ It for Themselves": {
+        "image": "https://file.garden/akcbdIW-JC2LjOx6/Achievements/wom.png",
+        "description": "Elect Barbara Boxer.",
+        "cannotBeCheated": true
+    },
+    "Hope": {
+        "image": "https://file.garden/akcbdIW-JC2LjOx6/Achievements/hopea.png",
+        "description": "Win with Clinton.",
+        "cannotBeCheated": true
+    },
+    "Thinking About Tomorrow": {
+        "image": "https://file.garden/akcbdIW-JC2LjOx6/Achievements/1992.png",
+        "description": "Lose but save Bill’s career.",
+        "cannotBeCheated": true
+    },
+    "Second Time’s the Charm": {
+        "image": "https://file.garden/akcbdIW-JC2LjOx6/Achievements/sad.png",
+        "description": "Win with Bumpers.",
+        "cannotBeCheated": true
+    },
+    "I Did Not…": {
+        "image": "https://file.garden/akcbdIW-JC2LjOx6/Achievements/scand.png",
+        "description": "Lose Arkansas with Clinton.",
+        "cannotBeCheated": true
+    },
+    "The Third Way": {
+        "image": "https://file.garden/akcbdIW-JC2LjOx6/Achievements/third%20way.png",
+        "description": "Embrace Clintonism.",
+        "cannotBeCheated": true
+    },
+    "Slick": {
+        "image": "https://file.garden/akcbdIW-JC2LjOx6/Achievements/slikk.png",
+        "description": "Win with maximum scandal (Cakewalk allowed).",
+        "cannotBeCheated": false
+    },
+    "The Wrong Man Won": {
+        "image": "https://file.garden/akcbdIW-JC2LjOx6/Achievements/prison.png",
+        "description": "Win with minimal trust.",
+        "cannotBeCheated": true
+    },
+    "The Reports of My Death…": {
+        "image": "https://file.garden/akcbdIW-JC2LjOx6/Achievements/tawn.png",
+        "description": "Win without compromising.",
+        "cannotBeCheated": true
+    },
+    "P.S. I Love You": {
+        "image": "https://file.garden/akcbdIW-JC2LjOx6/Achievements/ily.png",
+        "description": "Get Homeward Bound.",
+        "cannotBeCheated": true
+    }
+};
+
+//#endcode
