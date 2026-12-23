@@ -453,12 +453,17 @@ campaignTrail_temp.opponents_weighted_json = [
 ];
 
 campaignTrail_temp.modBoxTheme = {
-    "header_color": "#0f172a",
+    "header_color": "#1c1c22",
     "header_text_color": "#ffffff",
+    "header_text_shadow": "1px 1px 2px rgba(0, 0, 0, 0.7)",
     "description_background_color": "#ffffff",
     "description_text_color": "#111827",
-    "main_color": "#bfe6ff",
-    "secondary_color": "#2563eb",
+    "main_color": "#fcfcfc",
+    "secondary_color": "#1947a3",
+    "secondary_hover_color": "#123577",
+    "scrollbar_color": "#2c313c #abb2bf",
+    "scrollbar_width": "thin",
+    "image_border": "3px solid #1c1c22",
     "ui_text_color": "#ffffff"
 };
 
@@ -479,20 +484,20 @@ jet_data = {
     "quoteTextColor": "#ffffff",
     "endingTextColor": "#000000",
     "modBoxTheme": {
-        "header_color": "#0f172a",
+        "header_color": "#1c1c22",
         "header_text_color": "#ffffff",
         "header_image_url": "",
-        "header_text_shadow": "",
+        "header_text_shadow": "1px 1px 2px rgba(0, 0, 0, 0.7)",
         "header_font": "",
         "header_margin": "",
         "description_background_color": "#ffffff",
         "description_text_color": "#111827",
-        "main_color": "#bfe6ff",
-        "secondary_color": "#2563eb",
-        "secondary_hover_color": "",
-        "scrollbar_color": "",
-        "scrollbar_width": "",
-        "image_border": "",
+        "main_color": "#fcfcfc",
+        "secondary_color": "#1947a3",
+        "secondary_hover_color": "#123577",
+        "scrollbar_color": "#2c313c #abb2bf",
+        "scrollbar_width": "thin",
+        "image_border": "3px solid #1c1c22",
         "election_image_display": "",
         "ui_text_color": "#ffffff"
     }
@@ -1271,12 +1276,44 @@ function setupMusicPlayer() {
 
 setupMusicPlayer();
 
-    document.head.innerHTML += `<link
-      rel="stylesheet"
-      href="https://jetsimon.com/public/crt.css"
-    >`
-    
-    document.body.classList.add("crt");
+;(() => {
+  const key = "ps1988.crt";
+  const css = "https://jetsimon.com/public/crt.css";
+  const body = document.body;
+  let enabled = true;
+  try {
+    const saved = localStorage.getItem(key);
+    if (saved !== null) enabled = saved === "on";
+  } catch {}
+
+  document.getElementById("mod-crt-toggle")?.remove();
+  const toggle = document.createElement("button");
+  toggle.id = "mod-crt-toggle";
+  toggle.type = "button";
+  toggle.style.cssText = "display:inline-block;position:relative;z-index:3;background:#fff;color:#000;border:1px solid #555;border-radius:2px;opacity:1;padding:3px 8px;margin:3px 6px;min-width:0;height:auto;line-height:1.3;font: bold 12px Arial,sans-serif;cursor:pointer;";
+  function render() {
+    if (enabled && !document.querySelector('link[href="' + css + '"]')) {
+      const link = document.createElement("link");
+      link.rel = "stylesheet";
+      link.href = css;
+      document.head.appendChild(link);
+    }
+    body.classList.toggle("crt", enabled);
+    toggle.textContent = enabled ? "Disable CRT" : "Enable CRT";
+    toggle.title = enabled ? "Turn off the CRT effect" : "Turn on the CRT effect";
+  }
+  toggle.addEventListener("click", () => {
+    enabled = !enabled;
+    render();
+    try { localStorage.setItem(key, enabled ? "on" : "off"); } catch {}
+  });
+  render();
+  const footer = document.querySelector(".footer");
+  const game = document.getElementById("game_window");
+  if (footer) footer.prepend(toggle);
+  else if (game) (document.getElementById("player") || game).after(toggle);
+  else body.appendChild(toggle);
+})();
 
 // <img src="https://file.garden/akcbdIW-JC2LjOx6/Rev./introo.png" width="800">
 document.getElementById("inner_window_1").children[0].innerHTML = `<img src="https://file.garden/akcbdIW-JC2LjOx6/Rev./introo.png" width="500">`;
